@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "superwelt",
+  "version": "1.0.0",
+  "name": "Tills verrückte Welt",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.superwelt.Superwelt",
+      "de.superwelt.Extras"
+    ],
+    "client": [
+      "de.superwelt.SuperweltClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}
